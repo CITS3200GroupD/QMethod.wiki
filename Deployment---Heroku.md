@@ -23,7 +23,7 @@ Open a new command line and `cd` into a directory to temporarily hold the files 
 *ALPHA: The following link is only accurate for alpha version
 
 ```
-cd path/to/directory
+cd <path/to/your/directory>
 git clone -b deploy-test https://github.com/CITS3200GroupD/QMethod.git
 ``` 
 
