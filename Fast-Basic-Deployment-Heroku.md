@@ -84,9 +84,11 @@ Copy this string to your clipboard. We will now be going back to our Heroku CLI 
 
 Now that our database has been fully setup, including a compass client for monitoring and viewing raw database data, we can now create a heroku application with a link to the mongoDB database.
 
-First, click this button.
+First, click this button. 
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/CITS3200GroupD/QMethod/tree/deploy-test)
+
+This will automatically handle the deployment of the application for you, no hands on required! Note that this means you will have no control over the basic settings and file configuration, so for a more advanced setup, use the advanced setup guide.
 
 ![Deployment Page](https://i.imgur.com/VJlylTj.png)
 
