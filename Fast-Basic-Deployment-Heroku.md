@@ -20,7 +20,7 @@ First you will need to create a Heroku account, install `git`, `heroku-cli` and 
 
 First, click this button.
 
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/CITS3200GroupD/QMethod/tree/deploy-test&env[MONGODB_URI]=blank)
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/CITS3200GroupD/QMethod/tree/deploy-test)
 
 Notice that the application will install and load as expected at first glance, however this will result in an error as we have yet to configure the remote mongoDB Database.
 
