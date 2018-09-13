@@ -80,9 +80,9 @@ heroku  https://git.heroku.com/qmethod-test1app.git (push)
 ```
 We are now almost done with the setup for Heroku, and all we have to do is call `git push heroku deploy-test:master` to setup the front-end application. *ALPHA: This command is different for the release version.
 
-If you do so you notice that the application will install and load as expected at first glance, however 
+If you do so you notice that the application will install and load as expected at first glance, however this will result in an error as we have yet to configure the remote mongoDB Database.
 
-Before we proceed however we should create a remote database and link this to our heroku application.
+Thus before we push the files to Heroku we should create a remote database and link this to our heroku application.
 
 ## Setting up your database
 
