@@ -8,23 +8,13 @@ In the final version of QMethod, there may be a less hands on approach to deploy
 
 # Prerequisites
 
-First you will need to create a Heroku account, install `git`, `heroku-cli` and the MongoDB Compass application onto your local machine. Heroku provides an installation package that does this for you. Please follow the following guides on how to do so:
+First you will need to create a Heroku account and MongoDB Atlas account, as well as install the MongoDB Compass application onto your local machine. Please follow the following guides on how to do so:
 
 [Signup for Heroku](https://signup.heroku.com/)
 
 [Signup for MongoDB Atlas](https://www.mongodb.com/cloud/atlas)
 
 [Download and install MongoDB Compass](https://www.mongodb.com/download-center#compass)
-
-# Instructions to deploy QMethod App to Heroku
-
-First, click this button.
-
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/CITS3200GroupD/QMethod/tree/deploy-test)
-
-Notice that the application will install and load as expected at first glance, however this will result in an error as we have yet to configure the remote mongoDB Database.
-
-Thus before we push the files to Heroku we should create a remote database and link this to our heroku application.
 
 ## Setting up your database
 
@@ -90,15 +80,15 @@ We will now need to generate the string for our application's mongoDB driver.
 
 Copy this string to your clipboard. We will now be going back to our Heroku CLI terminal window and inputting this to link our database to our heroku application.
 
-## Back to Heroku
+## Initialising Heroku
 
-Now that our database has been fully setup, including a compass client for monitoring and viewing raw database data, we can now link our application to the mongoDB database.
+Now that our database has been fully setup, including a compass client for monitoring and viewing raw database data, we can now create a heroku application with a link to the mongoDB database.
 
-*ALPHA:
- 
-`heroku config:set MONGODB_URI=mongodb://<link you copied from above>`
+First, click this button.
 
-Now that the database has been linked, we can run `git push heroku deploy-test:master`. This will push the files to Heroku and deploy the application at the given URL. Open the URL in your browser. It may take some time to load as the server has to "wake up" first (free Heroku apps go to sleep after 30 minutes).
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/CITS3200GroupD/QMethod/tree/deploy-test)
+
+![Deployment Page](https://i.imgur.com/VJlylTj.png)
 
 # Custom Domain Names
 
