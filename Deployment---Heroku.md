@@ -30,8 +30,7 @@ We will be hosting the data from our survey on a seperate remote host. This can 
 
 # Mongo Atlas
 
-# Back to Heroku-CLI
-
+# Back to Heroku
 
 *ALPHA: 
 
