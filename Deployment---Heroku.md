@@ -31,9 +31,9 @@ Open a new command line and `cd` into a directory to temporarily hold the files 
 
 We will be hosting the data from our survey on a seperate remote host. This can be done either through MongoDB Atlas or mLab.
 
-# Mongo Atlas
+### Mongo Atlas
 
-# Back to Heroku
+## Back to Heroku
 
 *ALPHA: 
 
