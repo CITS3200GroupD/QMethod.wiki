@@ -2,7 +2,7 @@
 
 *NOTE: This guide is a WIP and this alpha version of QMethod requires significantly more involvement that has been laid out here to fully deploy.
 
-This article is based upon: https://devcenter.heroku.com/articles/mean-apps-restful-api#create-a-restful-api-server-with-node-js-and-express and the following method is only applicable to deploloyment on Heroku. 
+This article is based upon [this guide](https://devcenter.heroku.com/articles/mean-apps-restful-api#create-a-restful-api-server-with-node-js-and-express) and the following method is only applicable to deploloyment on Heroku. 
 
 In the final version of QMethod, there may be a less hands on approach to deploying/initialising a QMethod Heroku App entirely through the browser. 
 
@@ -23,6 +23,9 @@ Open a new command line and `cd` into a directory to temporarily hold the files 
 *ALPHA: The following link is only accurate for alpha version
 
 `git clone -b deploy-test https://github.com/CITS3200GroupD/QMethod.git` 
+
+## Setting up Heroku CLI
+
 
 ## Setting up your database
 
