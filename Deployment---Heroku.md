@@ -8,17 +8,21 @@ In the final version of QMethod, there may be a less hands on approach to deploy
 
 # Prerequisites
 
-First you will need to install `git`, `heroku-cli` and the MongoDB Compass application onto your local machine. Heroku provides an installation package that does this for you. Please follow the following guides on how to do so:
+First you will need to create a Heroku account, install `git`, `heroku-cli` and the MongoDB Compass application onto your local machine. Heroku provides an installation package that does this for you. Please follow the following guides on how to do so:
 
-https://devcenter.heroku.com/articles/heroku-cli#download-and-install
+[Signup for Heroku](https://signup.heroku.com/)
 
-https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
+[Download and install Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli#download-and-install)
+
+[Download and install git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+
+[Download and install MongoDB Compass](https://www.mongodb.com/download-center#compass)
 
 # Instructions to deploy QMethod App to Heroku
 
 ## Creating Git Directory
 
-Open a new command line and `cd` into a directory to temporarily hold the files for your QMethod app.
+Open a new command line window (or terminal) and `cd` into a directory to temporarily hold the files for your QMethod app.
 
 *ALPHA: The following link is only accurate for alpha version
 
@@ -29,6 +33,39 @@ git clone -b deploy-test https://github.com/CITS3200GroupD/QMethod.git
 
 ## Setting up Heroku CLI
 
+If you have not already, [sign up for a heroku account](https://signup.heroku.com/) and [install the heroku CLI](https://devcenter.heroku.com/articles/heroku-cli#download-and-install). Then, in the samw command line interface window you are already in, enter `heroku --version` to verify that you have `heroku-cli` installed.
+
+```
+heroku --version
+heroku/7.0.0 (darwin-x64) node-v8.0.0
+```
+
+Next, enter `heroku login` and you will be prompted for your heroku account details.
+
+```
+heroku login
+Enter your Heroku credentials.
+Email: adam@example.com
+Password (typing will be hidden):
+Authentication successful.
+```
+(The CLI saves your email address and an API token to ~/.netrc for future use. For more information, see Heroku CLI Authentication.)
+
+Now ensuring that your terminal window is open in the same path as the directory holding the QMethod source files, run `heroku create <APP NAME>`. (Replace APP NAME with the desired name of your application (will appera in url)). 
+
+You can use `git remote -v` to verify that this has been completed successfully.
+
+```
+heroku create qmethod-test1app
+Creating app... done, ⬢ thawing-inlet-61413
+https://thawing-inlet-61413.herokuapp.com/ | https://git.heroku.com/qmethod-test1app.git
+git remote -v
+heroku  https://git.heroku.com/qmethod-test1app.git (fetch)
+heroku  https://git.heroku.com/qmethod-test1app.git (push)
+```
+We are now almost done with the setup for Heroku, and all we have to do is call `git push heroku master` to setup the front-end application.
+
+Before we proceed however we should create a remote database and link this to our heroku application.
 
 ## Setting up your database
 
@@ -37,6 +74,8 @@ We will be hosting the data from our survey on a seperate remote host. This can 
 ### Mongo Atlas
 
 ## Back to Heroku
+
+Now that our database has been fully setup, including a compass client for monitoring and viewing raw database data, we can now link our application to the mongoDB database.
 
 *ALPHA: 
 
