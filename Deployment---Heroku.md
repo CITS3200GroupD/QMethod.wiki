@@ -22,7 +22,10 @@ Open a new command line and `cd` into a directory to temporarily hold the files 
 
 *ALPHA: The following link is only accurate for alpha version
 
-`git clone -b deploy-test https://github.com/CITS3200GroupD/QMethod.git` 
+```
+cd path/to/directory
+git clone -b deploy-test https://github.com/CITS3200GroupD/QMethod.git
+``` 
 
 ## Setting up Heroku CLI
 
