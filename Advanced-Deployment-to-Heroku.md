@@ -22,16 +22,31 @@ First you will need to create a Heroku account, install `git`, `heroku-cli` and 
 
 ## Creating Git Directory
 
-Open a new command line window (or terminal) and `cd` into a directory to temporarily hold the files for your QMethod app.
+Open a new command line window (or terminal) and `cd` into a directory to temporarily hold the files for your QMethod app. Then run `git clone -b deploy-test https://github.com/CITS3200GroupD/QMethod.git`
 
 *ALPHA: The following link is only accurate for alpha version
 
 ```
 cd <path/to/your/directory>
 git clone -b deploy-test https://github.com/CITS3200GroupD/QMethod.git
-``` 
+Cloning into 'QMethod'...
+remote: Counting objects: 2302, done.
+remote: Compressing objects: 100% (427/427), done.
+remote: Total 2302 (delta 324), reused 177 (delta 32), pack-reused 1828
+Receiving objects: 100% (2302/2302), 2.11 MiB | 1.19 MiB/s, done.
+Resolving deltas: 100% (890/890), done.
+Checking out files: 100% (76/76), done.
+```
+
+Now `cd QMethod` into the newly created QMethod folder for the next step.
+
+```
+path/to/dir> cd QMethod
+path/to/dir/QMethod>
+```
 
 ## Setting up Heroku CLI
+
 
 If you have not already, [sign up for a heroku account](https://signup.heroku.com/) and [install the heroku CLI](https://devcenter.heroku.com/articles/heroku-cli#download-and-install). Then, in the samw command line interface window you are already in, enter `heroku --version` to verify that you have `heroku-cli` installed.
 
@@ -63,7 +78,9 @@ git remote -v
 heroku  https://git.heroku.com/qmethod-test1app.git (fetch)
 heroku  https://git.heroku.com/qmethod-test1app.git (push)
 ```
-We are now almost done with the setup for Heroku, and all we have to do is call `git push heroku master` to setup the front-end application.
+We are now almost done with the setup for Heroku, and all we have to do is call `git push heroku deploy-test:master` to setup the front-end application. *ALPHA: This command is different for the release version.
+
+If you do so you notice that the application will install and load as expected at first glance, however 
 
 Before we proceed however we should create a remote database and link this to our heroku application.
 
@@ -72,6 +89,8 @@ Before we proceed however we should create a remote database and link this to ou
 We will be hosting the data from our survey on a seperate remote host. This can be done either through MongoDB Atlas or mLab.
 
 ### Mongo Atlas
+
+
 
 ## Back to Heroku
 
